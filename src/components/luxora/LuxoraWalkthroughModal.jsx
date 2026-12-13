@@ -24,7 +24,7 @@ export default function LuxoraWalkthroughModal({ isOpen, onClose }) {
         {/* 3D Walkthrough Viewport */}
         <div className="relative aspect-video w-full bg-black flex items-center justify-center overflow-hidden">
           <img
-            src="/assets/walkthrough-thumb.jpg"
+            src="./assets/walkthrough-thumb.jpg"
             alt="3D Walkthrough"
             className="w-full h-full object-cover opacity-90 scale-100 hover:scale-105 transition-transform duration-1000"
           />

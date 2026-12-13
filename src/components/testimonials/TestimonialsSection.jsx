@@ -14,8 +14,8 @@ export default function TestimonialsSection({ onWatchStory }) {
       area: '8,500 sq.ft Villa',
       rating: 5,
       quote: 'White Triad & Luxora transformed our plot into an architectural sanctuary. Ananya’s spatial orientation brought ocean breezes and dappled sunlight into every room. The turnkey handover was exactly on schedule, to the day.',
-      videoThumbnail: '/assets/horizon-project.jpg',
-      avatar: '/assets/dock-avatar.jpg',
+      videoThumbnail: './assets/horizon-project.jpg',
+      avatar: './assets/dock-avatar.jpg',
       highlight: 'Delivered in 18 Months On-Time',
     },
     {
@@ -27,8 +27,8 @@ export default function TestimonialsSection({ onWatchStory }) {
       area: '4,800 sq.ft Penthouse',
       rating: 5,
       quote: 'The level of joinery precision in our minimalist penthouse is comparable to European luxury ateliers. Hidden flush walls, concealed AC coving, and the brass ring lighting create an atmosphere of pure serenity.',
-      videoThumbnail: '/assets/types/minimalist.png',
-      avatar: '/assets/dock-avatar.jpg',
+      videoThumbnail: './assets/types/minimalist.png',
+      avatar: './assets/dock-avatar.jpg',
       highlight: '100% Flush Joinery Finish',
     },
     {
@@ -40,8 +40,8 @@ export default function TestimonialsSection({ onWatchStory }) {
       area: '9,600 sq.ft Courtyard',
       rating: 5,
       quote: 'Restoring a 90-year-old family mansion without losing its soul requires immense reverence. White Triad seamlessly integrated modern climate control and smart lighting into carved teak beams. Truly masterful craft.',
-      videoThumbnail: '/assets/types/traditional.png',
-      avatar: '/assets/dock-avatar.jpg',
+      videoThumbnail: './assets/types/traditional.png',
+      avatar: './assets/dock-avatar.jpg',
       highlight: 'Award-Winning Heritage Restoration',
     },
     {
@@ -53,8 +53,8 @@ export default function TestimonialsSection({ onWatchStory }) {
       area: '5,200 sq.ft Retreat',
       rating: 5,
       quote: 'Waking up inside a cantilevered glass pavilion hovering over tea estates is magical. The acoustic sealing means total silence inside even during Nilgiri monsoon storms. White Triad delivered pure poetry in steel and stone.',
-      videoThumbnail: '/assets/ooty-pavilion.jpg',
-      avatar: '/assets/dock-avatar.jpg',
+      videoThumbnail: './assets/ooty-pavilion.jpg',
+      avatar: './assets/dock-avatar.jpg',
       highlight: 'High-Altitude Structural Engineering',
     },
   ];

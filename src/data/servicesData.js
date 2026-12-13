@@ -13,7 +13,7 @@ export const SERVICES_DATA = [
     title: 'Living Room',
     badge: 'LIVING ROOM',
     category: 'social',
-    image: '/assets/services/rooms/living-room.jpg',
+    image: './assets/services/rooms/living-room.jpg',
     tagline: 'Thoughtful conversation zones and timeless comfort',
     description: 'Transform your central gathering space with bespoke modular seating, acoustic fluted timber paneling, sculptural halo pendant lighting, and warm architectural underglow.',
     features: [
@@ -33,7 +33,7 @@ export const SERVICES_DATA = [
     title: 'Bedroom',
     badge: 'BEDROOM',
     category: 'private',
-    image: '/assets/services/rooms/bedroom.jpg',
+    image: './assets/services/rooms/bedroom.jpg',
     tagline: 'Tranquil sanctuaries crafted for restorative rest',
     description: 'A serene sleeping haven featuring padded velvet or leather headboards, integrated warm nightstand pendants, floating dressers, and soothing biophilic acoustics.',
     features: [
@@ -53,7 +53,7 @@ export const SERVICES_DATA = [
     title: 'Modular Kitchen',
     badge: 'MODULAR KITCHEN',
     category: 'fitouts',
-    image: '/assets/services/rooms/modular-kitchen.jpg',
+    image: './assets/services/rooms/modular-kitchen.jpg',
     tagline: 'Culinary precision with seamless ergonomics',
     description: 'High-performance modular kitchens engineered with Blum soft-close hardware, anti-scratch acrylic or matte lacquer finishes, quartz countertops, and breakfast islands.',
     features: [
@@ -73,7 +73,7 @@ export const SERVICES_DATA = [
     title: 'Dining Area',
     badge: 'DINING AREA',
     category: 'social',
-    image: '/assets/services/rooms/dining-area.jpg',
+    image: './assets/services/rooms/dining-area.jpg',
     tagline: 'Artful dinner gatherings framed by warm atmosphere',
     description: 'Sculptural dining rooms with solid walnut or sintered stone tables, ergonomic curved dining armchairs, museum art niches, and signature multi-drop globe chandeliers.',
     features: [
@@ -95,7 +95,7 @@ export const SERVICES_DATA = [
     title: 'Bathroom',
     badge: 'BATHROOM',
     category: 'private',
-    image: '/assets/services/rooms/bathroom.jpg',
+    image: './assets/services/rooms/bathroom.jpg',
     tagline: 'Spa-inspired luxury and wellness sanctuaries',
     description: 'Bespoke master bathrooms and powder rooms featuring anti-fog circular halo LED mirrors, walk-in rain showers with frameless fluted glass, and suspended vanity consoles.',
     features: [
@@ -115,7 +115,7 @@ export const SERVICES_DATA = [
     title: 'Kids Room',
     badge: 'KIDS ROOM',
     category: 'private',
-    image: '/assets/services/rooms/kids-room.jpg',
+    image: './assets/services/rooms/kids-room.jpg',
     tagline: 'Imaginative, safe and versatile multi-level spaces',
     description: 'Whimsical yet sophisticated children’s suites equipped with architectural bunk beds, built-in wooden storage stairs, study workstations, and soft-cushioned play zones.',
     features: [
@@ -135,7 +135,7 @@ export const SERVICES_DATA = [
     title: 'Home Office',
     badge: 'HOME OFFICE',
     category: 'private',
-    image: '/assets/services/rooms/home-office.jpg',
+    image: './assets/services/rooms/home-office.jpg',
     tagline: 'Focus-driven productivity with executive aesthetics',
     description: 'Quiet, clutter-free private study spaces combining acoustic fluted oak slat partitions, wide executive desks, hidden wire conduits, and illuminated book shelving.',
     features: [
@@ -155,7 +155,7 @@ export const SERVICES_DATA = [
     title: 'Balcony',
     badge: 'BALCONY',
     category: 'social',
-    image: '/assets/services/rooms/balcony.jpg',
+    image: './assets/services/rooms/balcony.jpg',
     tagline: 'Lush open-air retreat connecting home and nature',
     description: 'Transform balconies into tranquil urban gardens featuring automated vertical biophilic plant walls, weather-resistant wicker lounge seating, and wooden decking.',
     features: [
@@ -177,7 +177,7 @@ export const SERVICES_DATA = [
     title: 'False Ceiling',
     badge: 'FALSE CEILING',
     category: 'fitouts',
-    image: '/assets/services/rooms/false-ceiling.jpg',
+    image: './assets/services/rooms/false-ceiling.jpg',
     tagline: 'Architectural dimension, coving and diffused glow',
     description: 'Gypsum and wood composite ceiling designs that conceal air conditioning, audio speakers, and wiring while delivering multi-layered, dimmable architectural cove lighting.',
     features: [
@@ -197,7 +197,7 @@ export const SERVICES_DATA = [
     title: 'Wardrobe',
     badge: 'WARDROBE',
     category: 'fitouts',
-    image: '/assets/services/rooms/wardrobe.jpg',
+    image: './assets/services/rooms/wardrobe.jpg',
     tagline: 'High-fashion storage and curated boutique displays',
     description: 'Floor-to-ceiling walk-in and sliding wardrobes with anodized black aluminum framing, fluted or bronze-tinted glass doors, smart sensor lighting, and velvet accessory trays.',
     features: [
@@ -217,7 +217,7 @@ export const SERVICES_DATA = [
     title: 'Wall Decor',
     badge: 'WALL DECOR',
     category: 'fitouts',
-    image: '/assets/services/rooms/wall-decor.jpg',
+    image: './assets/services/rooms/wall-decor.jpg',
     tagline: 'Sculptural statements and textured luxury surfaces',
     description: 'Transform blank walls into captivating focal points using acoustic wood fluting, floating media consoles with underglow, limewash plaster textures, and art spotlights.',
     features: [
@@ -237,7 +237,7 @@ export const SERVICES_DATA = [
     title: 'Space Planning',
     badge: 'SPACE PLANNING',
     category: 'social',
-    image: '/assets/services/rooms/space-planning.jpg',
+    image: './assets/services/rooms/space-planning.jpg',
     tagline: 'Intelligent spatial flow and effortless harmony',
     description: 'Master spatial restructuring that removes visual clutter, optimizes natural cross-ventilation, zones open-plan apartments, and ensures expansive, effortless movement.',
     features: [

@@ -145,7 +145,7 @@ export default function LeftDock({ isPlayingStory = false }) {
       <div className="flex flex-col items-center pt-1 cursor-pointer group">
         <div className="relative w-8 h-8 rounded-full overflow-hidden border border-white/30 group-hover:border-[#dfb482] transition-colors p-[1px] shadow-sm">
           <img 
-            src="/assets/dock-avatar.jpg" 
+            src="./assets/dock-avatar.jpg" 
             alt="Follow Us" 
             className="w-full h-full object-cover rounded-full group-hover:scale-110 transition-transform duration-500"
           />

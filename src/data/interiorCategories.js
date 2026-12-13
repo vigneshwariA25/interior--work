@@ -64,12 +64,12 @@ export const INTERIOR_CATEGORIES_DATA = {
         label: 'Modern Furniture',
       },
     ],
-    video: '/assets/modern.mp4',
+    video: './assets/modern.mp4',
     walkthrough: {
       title: '3D Walkthrough',
       subtitle: 'Modern Living Pavilion',
-      image: '/assets/walkthrough-thumb.jpg',
-      video: '/assets/modern.mp4',
+      image: './assets/walkthrough-thumb.jpg',
+      video: './assets/modern.mp4',
     },
     services: [
       {
@@ -102,7 +102,7 @@ export const INTERIOR_CATEGORIES_DATA = {
       badge: "LET'S DESIGN YOUR SPACE",
       title: 'Book a Free Consultation',
     },
-    backgroundImage: '/assets/types/modern.png',
+    backgroundImage: './assets/types/modern.png',
     isDarkTheme: true,
     theme: {
       accentColor: '#d4944e',
@@ -171,12 +171,12 @@ export const INTERIOR_CATEGORIES_DATA = {
         label: 'Zero Clutter Ergonomics',
       },
     ],
-    video: '/assets/minimalist.mp4',
+    video: './assets/minimalist.mp4',
     walkthrough: {
       title: '3D Walkthrough',
       subtitle: 'Zen Spatial Tour',
-      image: '/assets/walkthrough-thumb.jpg',
-      video: '/assets/minimalist.mp4',
+      image: './assets/walkthrough-thumb.jpg',
+      video: './assets/minimalist.mp4',
     },
     services: [
       {
@@ -209,7 +209,7 @@ export const INTERIOR_CATEGORIES_DATA = {
       badge: 'SIMPLIFY YOUR HOME',
       title: 'Book a Minimalist Audit',
     },
-    backgroundImage: '/assets/types/minimalist.png',
+    backgroundImage: './assets/types/minimalist.png',
     isDarkTheme: false,
     theme: {
       accentColor: '#7c8c80',
@@ -278,12 +278,12 @@ export const INTERIOR_CATEGORIES_DATA = {
         label: 'Reclaimed Leather & Iron',
       },
     ],
-    video: '/assets/industrial.mp4',
+    video: './assets/industrial.mp4',
     walkthrough: {
       title: '3D Walkthrough',
       subtitle: 'Urban Warehouse Tour',
-      image: '/assets/walkthrough-thumb.jpg',
-      video: '/assets/industrial.mp4',
+      image: './assets/walkthrough-thumb.jpg',
+      video: './assets/industrial.mp4',
     },
     services: [
       {
@@ -316,7 +316,7 @@ export const INTERIOR_CATEGORIES_DATA = {
       badge: 'CRAFT YOUR URBAN LOFT',
       title: 'Plan an Industrial Concept',
     },
-    backgroundImage: '/assets/types/industrial.png',
+    backgroundImage: './assets/types/industrial.png',
     isDarkTheme: true,
     theme: {
       accentColor: '#d97736',
@@ -388,7 +388,7 @@ export const INTERIOR_CATEGORIES_DATA = {
     walkthrough: {
       title: '3D Walkthrough',
       subtitle: 'Grand Heritage Estate',
-      image: '/assets/walkthrough-thumb.jpg',
+      image: './assets/walkthrough-thumb.jpg',
     },
     services: [
       {
@@ -421,7 +421,7 @@ export const INTERIOR_CATEGORIES_DATA = {
       badge: 'CELEBRATE TIMELESS GRACE',
       title: 'Consult Master Craftsmen',
     },
-    backgroundImage: '/assets/types/traditional.png',
+    backgroundImage: './assets/types/traditional.png',
     isDarkTheme: true,
     theme: {
       accentColor: '#d49b42',
@@ -493,7 +493,7 @@ export const INTERIOR_CATEGORIES_DATA = {
     walkthrough: {
       title: '3D Walkthrough',
       subtitle: 'Sky Penthouse Tour',
-      image: '/assets/walkthrough-thumb.jpg',
+      image: './assets/walkthrough-thumb.jpg',
     },
     services: [
       {
@@ -526,7 +526,7 @@ export const INTERIOR_CATEGORIES_DATA = {
       badge: 'INNOVATE YOUR ENVIRONMENT',
       title: 'Schedule Contemporary Session',
     },
-    backgroundImage: '/assets/types/contemperary.png',
+    backgroundImage: './assets/types/contemperary.png',
     isDarkTheme: false,
     theme: {
       accentColor: '#8a6d48',
@@ -598,7 +598,7 @@ export const INTERIOR_CATEGORIES_DATA = {
     walkthrough: {
       title: '3D Walkthrough',
       subtitle: 'Palm Springs Villa Tour',
-      image: '/assets/walkthrough-thumb.jpg',
+      image: './assets/walkthrough-thumb.jpg',
     },
     services: [
       {
@@ -631,7 +631,7 @@ export const INTERIOR_CATEGORIES_DATA = {
       badge: 'REVIVE ICONIC 1950S LIVING',
       title: 'Book Mid-Century Styling',
     },
-    backgroundImage: '/assets/types/mid-century.png',
+    backgroundImage: './assets/types/mid-century.png',
     isDarkTheme: true,
     theme: {
       accentColor: '#dca336',

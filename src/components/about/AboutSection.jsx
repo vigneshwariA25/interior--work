@@ -69,7 +69,7 @@ export default function AboutSection() {
             <div className="relative rounded-3xl overflow-hidden border border-white/10 bg-[#161820] shadow-[0_20px_50px_rgba(0,0,0,0.6)]">
               <div className="aspect-[4/5] w-full overflow-hidden relative">
                 <img
-                  src="/assets/ananya-rao.jpg"
+                  src="./assets/ananya-rao.jpg"
                   alt="Ar. Ananya Rao - Principal Architect & Founder"
                   className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
                 />

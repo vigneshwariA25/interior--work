@@ -38,7 +38,7 @@ function App() {
   const handleWatchVideoStory = (testimonial) => {
     setActiveVideoStory({
       title: `${testimonial.project} — ${testimonial.name}`,
-      videoUrl: '/assets/hero-story.mp4',
+      videoUrl: './assets/hero-story.mp4',
     });
   };
 

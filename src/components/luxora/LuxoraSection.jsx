@@ -159,7 +159,7 @@ export default function LuxoraSection() {
         {/* Category High-Res Backdrop Base Image */}
         <img
           key={cat.backgroundImage || selectedType}
-          src={cat.backgroundImage || '/assets/luxora-bg.jpg'}
+          src={cat.backgroundImage || './assets/luxora-bg.jpg'}
           alt={`Luxora ${selectedType} Interior Studio`}
           className={`w-full h-full object-cover object-center absolute inset-0 transition-opacity duration-700 ease-in-out ${
             isVisible ? 'animate-luxora-bg' : ''
@@ -171,7 +171,7 @@ export default function LuxoraSection() {
             ref={videoRef}
             key={cat.video}
             src={cat.video}
-            poster={cat.backgroundImage || '/assets/luxora-bg.jpg'}
+            poster={cat.backgroundImage || './assets/luxora-bg.jpg'}
             playsInline
             muted={isMuted}
             onEnded={finishVideoAndReveal}

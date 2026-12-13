@@ -70,7 +70,7 @@ export default function HeroSection() {
         {/* Full-bleed Hero Video (hero section.mp4) */}
         <video
           ref={videoRef}
-          src="/assets/hero-story.mp4"
+          src="./assets/hero-story.mp4"
           playsInline
           muted={isMuted}
           onEnded={handleEndStory}
@@ -82,7 +82,7 @@ export default function HeroSection() {
 
         {/* Static Background Image (Visible when not playing story) */}
         <img
-          src="/assets/hero-bg.jpg"
+          src="./assets/hero-bg.jpg"
           alt="White Triad Architectural Interior"
           className={`w-full h-full object-cover object-center transition-opacity duration-1000 ease-in-out ${
             isPlayingStory ? 'opacity-0' : 'opacity-100 animate-bg-cinematic'

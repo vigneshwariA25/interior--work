@@ -39,8 +39,8 @@ export default function ServiceCardsStack({
   const defaultWalkthrough = {
     title: '3D Walkthrough',
     subtitle: 'Modern Living Pavilion',
-    image: '/assets/walkthrough-thumb.jpg',
-    video: '/assets/modern.mp4',
+    image: './assets/walkthrough-thumb.jpg',
+    video: './assets/modern.mp4',
   };
 
   const services = customServices && customServices.length > 0 ? customServices : defaultServices;
@@ -91,7 +91,7 @@ export default function ServiceCardsStack({
             <video
               key={walkthrough.video}
               src={walkthrough.video}
-              poster={walkthrough.image || '/assets/walkthrough-thumb.jpg'}
+              poster={walkthrough.image || './assets/walkthrough-thumb.jpg'}
               playsInline
               muted
               loop
@@ -100,7 +100,7 @@ export default function ServiceCardsStack({
             />
           ) : (
             <img
-              src={walkthrough.image || '/assets/walkthrough-thumb.jpg'}
+              src={walkthrough.image || './assets/walkthrough-thumb.jpg'}
               alt={walkthrough.title}
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
             />

@@ -25,7 +25,7 @@ export default function VideoModal({ isOpen, onClose }) {
         {/* Video Player Display */}
         <div className="relative aspect-video w-full bg-black flex items-center justify-center overflow-hidden">
           <img 
-            src="/assets/hero-bg.jpg" 
+            src="./assets/hero-bg.jpg" 
             alt="Architecture Walkthrough" 
             className="w-full h-full object-cover opacity-85 scale-105 animate-pulse"
             style={{ animationDuration: '4s' }}

@@ -14,7 +14,7 @@ export default function LifestyleCard({ onExplore }) {
         {/* Top Image Container */}
         <div className="relative rounded-[13px] overflow-hidden aspect-[16/7.5] sm:aspect-[16/8] max-h-[85px] w-full bg-[#181a22]">
           <img 
-            src="/assets/lifestyle.jpg" 
+            src="./assets/lifestyle.jpg" 
             alt="Crafted for your Lifestyle" 
             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
           />
